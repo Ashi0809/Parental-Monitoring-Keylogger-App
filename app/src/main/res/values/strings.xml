@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">SafeKids</string>
+    <string name="register_title">Register</string>
+    <string name="username_hint">Username</string>
+    <string name="email_hint">Email</string>
+    <string name="password_hint">Password</string>
+    <string name="confirm_password_hint">Confirm Password</string>
+    <string name="register_button">Register</string>
+    <string name="already_have_account">Already have an account? Login</string>
+    <string name="accessibility_service_description">Logs keyboard input for parental monitoring</string>
+    <string name="close">Close</string>
+</resources>

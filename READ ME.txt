@@ -1,0 +1,105 @@
+# 👁️‍🗨️ SafeKids - Parental Monitoring App (Keylogger)
+
+This Android app monitors child's keystrokes, app usage, search queries, inappropriate words, and clipboard activity to help parents stay informed.
+
+------
+
+## ⚙️ How to Install and Run
+
+> These steps assume you're copying the project manually (USB or Google Drive).
+
+### ✅ Step 1: Install Android Studio
+
+Download and install Android Studio on the new device:  
+👉 [https://developer.android.com/studio](https://developer.android.com/studio)
+
+During setup, install:
+
+- Android SDK
+- Android Emulator (optional)
+- SDK Build Tools
+
+---
+
+### ✅ Step 2: Copy the Project
+
+1. Copy the full project folder from your old laptop  
+   (this folder should contain `app/`, `gradle/`, `build.gradle`, etc.)
+2. Paste it into your desired location on the new laptop
+
+---
+
+### ✅ Step 3: Open Project in Android Studio
+
+1. Launch Android Studio
+2. Select **"Open"**
+3. Choose the folder you just copied
+4. Let it **sync Gradle** and **index files**
+
+---
+
+### ✅ Step 4: Run the App
+
+1. Click the green ▶️ **Run** button
+2. Choose an emulator or real Android device
+3. Grant **Accessibility** and **Usage Access** permissions on the phone when prompted
+4. Open the app
+5. In the login page - parent email- arambageashan@gmail.com
+                       parent password -4841558
+
+		       child email- ashanarambage@gmail.com
+                       child password- 3623119
+
+---
+
+## 🔍 Requirements
+
+- Android Studio (latest version)
+- Android SDK (API 30+ recommended)
+- Internet connection (for Gradle dependencies)
+- Java JDK 11 or 17 (auto-handled by Android Studio)
+- USB Debugging enabled (for real device testing)
+
+---
+
+## 📁 Important Notes
+
+- If the project uses Firebase:
+  - Copy your `google-services.json` into `app/`
+- All required libraries are automatically downloaded by Gradle
+- If Gradle sync fails, try:
+  - `File > Sync Project with Gradle Files`
+  - or click “Try Again” in the yellow warning bar
+
+---
+
+## 📱 Permissions to Grant on Child Device
+
+> The app needs these to work properly:
+
+- ✅ Accessibility Service
+- ✅ Usage Access
+- ✅ (Optional) Internet access (if syncing to Firebase)
+
+---
+
+## 🧑‍💻 Project Structure (Main Files)
+
+| File/Folder                      | Purpose                            |
+|----------------------------------|------------------------------------|
+| `KeyloggerAccessibilityService` | Captures typing and actions        |
+| `ParentMainActivity`            | Parent dashboard interface         |
+| `ChildAdapter` & `ChildModel`   | Child list UI logic                |
+| `activity_parent_main.xml`      | Main layout for the parent         |
+| `InappropriateWordActivity`     | Shows flagged words                |
+
+---
+
+## ✅ You're Ready to Go!
+
+Feel free to modify the UI or add new features like:
+- Remote sync (Firebase)
+- Notification alerts
+- Export logs to file
+
+
